@@ -51,3 +51,13 @@ The file goes into your downloads folder.
 
 ### File Name
 employee-report.csv
+
+## TASK 6
+### One advantage of CSV
+It's lightweight, great for sharing. Easily able to be put in excel which is a popular application that most businesses use for data. 
+
+### One advantage of JSON
+It shows the data as is like the property names of each object. Overall, it presents the data cleanly if you were to look at the file itself. 
+
+### Which format you think is better for automation
+JSON. Property names are labeled for each object and not stripped back, making it easier to work with for automation.

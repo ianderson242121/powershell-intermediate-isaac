@@ -18,5 +18,9 @@ $Report = $Employees1 | Select-Object -Property `
 #$Report
 
 ## TASK 5
-$ExportPath = "$Home\Downloads\employee-report.csv"
+$ExportPath = "$Home\Downloads\employee-report-CSV.csv"
 $Report | Export-Csv -Path $ExportPath
+
+## TASK 6
+$ExportPath2 = "$Home\Downloads\employee-report-JSON.json"
+$Report | ConvertTo-Json | Out-File -FilePath $ExportPath2
