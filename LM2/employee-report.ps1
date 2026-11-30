@@ -9,7 +9,7 @@ $Employees1 = Import-Csv -Path "$Home\Downloads\employees-1.csv"
     #"$($Employee.FirstName) $($Employee.LastName)"
 #}
 
-## TASK 4 | Deactivated the $Report as it's no longer needed |Creating a report that lists the employee's full name, department, and location.
+## TASK 4 | Deactivated the $Report as it's no longer needed | Creating a report that lists the employee's full name, department, and location.
 $Report = $Employees1 | Select-Object -Property `
     @{Name = 'Employee Name'; Expression = { "$($_.FirstName) $($_.LastName)" } },
     Department,
