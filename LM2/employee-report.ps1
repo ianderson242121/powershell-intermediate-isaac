@@ -1,4 +1,4 @@
-## TASK 1| Importing the CSV file so we can use it in the script.
+## TASK 1 | Importing the CSV file so we can use it in the script.
 $Employees1 = Import-Csv -Path "$Home\Downloads\employees-1.csv"
 
 ## TASK 2 | Deactivated as it's no longer needed | Finding what properties are used in the CSV file.
