@@ -18,7 +18,7 @@ Property 1: Department
 
 Property 2: FirstName
 
-Property 3: Last Name
+Property 3: LastName
 
 Property 4: Location
 
