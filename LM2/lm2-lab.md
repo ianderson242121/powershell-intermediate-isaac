@@ -52,7 +52,7 @@ The file goes into your downloads folder.
 ### File Name
 employee-report.csv
 
-## TASK 6
+## Task 6
 ### One advantage of CSV
 It's lightweight, great for sharing. Easily able to be put in excel which is a popular application that most businesses use for data. 
 
