@@ -1,1 +1,3 @@
-import-csv -path "$Home\Downloads\employees-1.csv"
+$Employees1 = Import-Csv -Path "$Home\Downloads\employees-1.csv"
+
+$Employees1 | Get-Member -MemberType NoteProperty
