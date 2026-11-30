@@ -1,0 +1,1 @@
+import-csv -path "$Home\Downloads\employees-1.csv"
