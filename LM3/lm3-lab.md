@@ -27,3 +27,11 @@ Password Last Set, Title, MemberOf
 13
 ### Types of missing information
 Missing values for department, email address, and office phone from these users
+
+## Task 6
+### Total Groups
+55
+### One Empty Group
+Domain Guests
+### One Administrative Group
+Domain Admins
