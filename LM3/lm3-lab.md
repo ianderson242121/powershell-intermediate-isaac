@@ -35,3 +35,11 @@ Missing values for department, email address, and office phone from these users
 Domain Guests
 ### One Administrative Group
 Domain Admins
+
+## Task 7
+### Number of computers
+48 | 1 is our computer, DC01, DataCenter
+### Number of Server Objects
+4
+### Number of Workstation Objects
+43
