@@ -21,3 +21,9 @@ Password Last Set, Title, MemberOf
 ## Task 4
 ### Number of disabled accounts
 5
+
+## Task 5
+### Number of accounts missing information
+13
+### Types of missing information
+Missing values for department, email address, and office phone from these users
