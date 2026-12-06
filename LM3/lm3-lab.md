@@ -1,0 +1,19 @@
+# Lab 3
+## Task 2
+### Users
+Set-ADUser
+### Groups
+Remove-ADGroup
+### Computers
+New-ADComputer
+### OU
+Get-ADOrganizationalUnit
+
+## Task 3
+### Number of Users 
+50+ There is so many users it's hard to count without messing up. 
+
+### Three Useful Properties
+Password Last Set, Title, MemberOf
+### Example Values
+9/8/2026 9:15:16 PM, IT Specialist, {CN=IT_Users,CN=Users,DC=nwtc,DC=local}
