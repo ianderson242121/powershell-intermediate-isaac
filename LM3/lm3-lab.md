@@ -17,3 +17,7 @@ Get-ADOrganizationalUnit
 Password Last Set, Title, MemberOf
 ### Example Values
 9/8/2026 9:15:16 PM, IT Specialist, {CN=IT_Users,CN=Users,DC=nwtc,DC=local}
+
+## Task 4
+### Number of disabled accounts
+5
