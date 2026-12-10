@@ -50,4 +50,5 @@ Remove-ADGroupMember
 A backup account should only have the permissions they need, granting total admin creates risk if it were to be compromised.
 
 # Task 6
-## Disable-ADAccount
+## Commands used
+Disable-ADAccount
