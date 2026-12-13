@@ -28,4 +28,12 @@ Import-Csv, foreach, Add-ADGroupMember
 ## Fields Modified
 Department, Title, Office Phone
 ## Commands used
-Import-Csv, foreach, Set-ADUser
+Import-Module ActiveDirectory, Import-Csv, foreach, Set-ADUser
+
+# Task 6
+## Script Purpose
+To automate user creation and group assignment. For any new employees, you can use this script to set them up. 
+## Commands included
+Import-Module ActiveDirectory, Import-Csv, foreach, New-ADUser, Add-ADGroupMember
+## Potential Future Improvements
+Instead of having to edit $CSVFile in the script yourself, I want the script to ask you for the destination instead and it will update the function itself. 
