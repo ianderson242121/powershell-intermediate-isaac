@@ -2,7 +2,7 @@
 ## Accounts created
 Imported the newemployees.csv file which contained the new user accounts needed to be created. 14 accounts were created, one user had already existed. 
 ## Accounts modified
-From the given updatemployees.csv file, we have modified the 10 accounts needed to be changed. The modifications were to the assign the correct labels department, title, and office phone. 
+From the given updatemployees.csv file, we have modified the 10 accounts needed to be changed. The modifications were to assign the correct labels department, title, and office phone. 
 ## Groups assigned
 From the newemployees.csv file that had 15 users, we have assigned the new users to their respective groups. Groups that had been used to assign these users were IT_Users, HR_Users, Finance_Users, Marketing_Users, Operations_Users, Executive_Users. 
 ## Automation benefits
