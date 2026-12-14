@@ -37,3 +37,11 @@ RDP_Sec: An error was encountered when transitioning from FSTAT...
 Proxy, Pre-staged app cleanup, CacheTask
 ## Task states
 Ready, Disabled, Running
+
+# Task 6
+## Script Purpose
+Generate a health check of the system that runs the script. It will give a report on what services, processes, event logs, and scheduled tasks are running on the system during the execution.
+## Commands included
+Get-Date, Out-File, Get-Service, Get-Process, Get-EventLog, Get-ScheduledTask
+## Potential future improvements
+Could add more information that can be gathered for the report. 
