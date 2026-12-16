@@ -21,7 +21,7 @@
     ],
     "HealthCheck": {
         "EventCount": 5,
-        "ProcessCount": 5,
+        "ProcessCount": 7,
         "MinimumFreeDiskPercent": 20
     },
     "ReportDirectory": "Reports"

@@ -34,7 +34,7 @@ First have your terminal lined up in the directory of the script. Once you do th
 Go into the provided toolkit-config.json, there you'll see properties you can edit or add. You may add more groups and OUs for departments, or you could add more events captured. Edit and then save. 
 
 # Description of input files and generated reports
-Like the above answers for each function, each have their own purpose in terms of the reports. The input files that you give should be in a structured format like in the example already there. There is a format you must follow, review the csvs in regards to future updates and new employees. If you needed to add more, just edit the file and keep the structure the same. The generated reports that are given from the scripts will be thrown into the reports folder. You can navigate to that foldert to view it. Each report is based on a function from the script.
+Like the above answers for each function, each have their own purpose in terms of the reports. The input files that you give should be in a structured format like in the example already there. There is a format you must follow, review the csvs in regards to future updates and new employees. If you needed to add more, just edit the file and keep the structure the same. The generated reports that are given from the scripts will be thrown into the reports folder. You can navigate to that folder to view it. Each report is based on a function from the script.
 
 # Known limitations
 Passwords are supplied across the board instead of one by one. Reports are on a fixed name basis, if you want to edit the file, you must do so yourself. 
