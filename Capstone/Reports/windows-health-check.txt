@@ -1,0 +1,430 @@
+=========================================
+WINDOWS HEALTH AUDIT REPORT
+Computer Name: PI-Isaac
+Report Date:   2026-12-16 18:20:18
+=========================================
+
+--- SERVICES ---
+
+Name                                       Status StartType
+----                                       ------ ---------
+ALG                                       Stopped    Manual
+AppIDSvc                                  Stopped    Manual
+Appinfo                                   Running    Manual
+AppMgmt                                   Stopped    Manual
+AppReadiness                              Stopped    Manual
+AppVClient                                Stopped  Disabled
+AppXSvc                                   Stopped Automatic
+AudioEndpointBuilder                      Running Automatic
+Audiosrv                                  Running Automatic
+AxInstSV                                  Stopped    Manual
+BDESVC                                    Stopped    Manual
+BFE                                       Running Automatic
+BITS                                      Stopped    Manual
+BluetoothUserService_3de26a               Stopped    Manual
+BrokerInfrastructure                      Running Automatic
+BTAGService                               Stopped    Manual
+BthAvctpSvc                               Stopped    Manual
+bthserv                                   Stopped    Manual
+camsvc                                    Running Automatic
+CaptureService_3de26a                     Stopped    Manual
+cbdhsvc_3de26a                            Running Automatic
+CDPSvc                                    Running Automatic
+CDPUserSvc_3de26a                         Running Automatic
+CertPropSvc                               Running    Manual
+ClipSVC                                   Stopped    Manual
+CloudBackupRestoreSvc_3de26a              Stopped    Manual
+COMSysApp                                 Stopped    Manual
+ConsentUxUserSvc_3de26a                   Stopped    Manual
+CoreMessagingRegistrar                    Running Automatic
+CredentialEnrollmentManagerUserSvc_3de26a Stopped    Manual
+CryptSvc                                  Running Automatic
+CscService                                Stopped  Disabled
+DcomLaunch                                Running Automatic
+dcsvc                                     Stopped    Manual
+defragsvc                                 Stopped    Manual
+DeviceAssociationBrokerSvc_3de26a         Stopped    Manual
+DeviceAssociationService                  Stopped    Manual
+DeviceInstall                             Stopped    Manual
+DevicePickerUserSvc_3de26a                Stopped    Manual
+DevicesFlowUserSvc_3de26a                 Stopped    Manual
+DevQueryBroker                            Stopped    Manual
+Dhcp                                      Running Automatic
+DiagTrack                                 Running Automatic
+DispBrokerDesktopSvc                      Running Automatic
+DisplayEnhancementService                 Stopped    Manual
+DmEnrollmentSvc                           Stopped    Manual
+dmwappushservice                          Stopped    Manual
+Dnscache                                  Running Automatic
+DoSvc                                     Stopped    Manual
+dot3svc                                   Stopped    Manual
+DPS                                       Running Automatic
+DsmSvc                                    Stopped    Manual
+DsSvc                                     Running    Manual
+EapHost                                   Stopped    Manual
+edgeupdate                                Stopped Automatic
+edgeupdatem                               Stopped    Manual
+EFS                                       Stopped    Manual
+embeddedmode                              Stopped    Manual
+EntAppSvc                                 Stopped    Manual
+EventLog                                  Running Automatic
+EventSystem                               Running Automatic
+fdPHost                                   Stopped    Manual
+FDResPub                                  Stopped    Manual
+FontCache                                 Running Automatic
+FrameServer                               Stopped    Manual
+FrameServerMonitor                        Stopped    Manual
+GameInputSvc                              Stopped    Manual
+gpsvc                                     Running Automatic
+GraphicsPerfSvc                           Stopped    Manual
+hidserv                                   Stopped    Manual
+hpatchmon                                 Stopped    Manual
+HvHost                                    Stopped    Manual
+IKEEXT                                    Stopped    Manual
+InstallService                            Running    Manual
+InventorySvc                              Stopped Automatic
+iphlpsvc                                  Running Automatic
+KeyIso                                    Running    Manual
+KPSSVC                                    Stopped    Manual
+KtmRm                                     Stopped    Manual
+LanmanServer                              Running Automatic
+LanmanWorkstation                         Running Automatic
+lfsvc                                     Running    Manual
+LicenseManager                            Running    Manual
+lltdsvc                                   Stopped    Manual
+lmhosts                                   Running    Manual
+LocalKdc                                  Stopped    Manual
+LSM                                       Running Automatic
+LxpSvc                                    Stopped    Manual
+MapsBroker                                Stopped  Disabled
+McpManagementService                      Stopped    Manual
+MDCoreSvc                                 Running Automatic
+MicrosoftEdgeElevationService             Stopped    Manual
+mpssvc                                    Running Automatic
+MSDTC                                     Running Automatic
+MSiSCSI                                   Stopped    Manual
+msiserver                                 Stopped    Manual
+NaturalAuthentication                     Stopped    Manual
+NcaSvc                                    Stopped    Manual
+NcbService                                Running    Manual
+Netlogon                                  Stopped    Manual
+Netman                                    Stopped    Manual
+netprofm                                  Running    Manual
+NetSetupSvc                               Stopped    Manual
+NetTcpPortSharing                         Stopped  Disabled
+NgcCtnrSvc                                Stopped    Manual
+NgcSvc                                    Stopped    Manual
+NlaSvc                                    Stopped    Manual
+NPSMSvc_3de26a                            Stopped    Manual
+nsi                                       Running Automatic
+OneSyncSvc_3de26a                         Running Automatic
+P9RdrService_3de26a                       Stopped    Manual
+PcaSvc                                    Running Automatic
+PerfHost                                  Stopped    Manual
+PimIndexMaintenanceSvc_3de26a             Stopped    Manual
+pla                                       Running    Manual
+PlugPlay                                  Running    Manual
+PolicyAgent                               Stopped    Manual
+Power                                     Running Automatic
+PrintDeviceConfigurationService           Stopped    Manual
+PrintNotify                               Stopped    Manual
+PrintScanBrokerService                    Stopped    Manual
+PrintWorkflowUserSvc_3de26a               Stopped    Manual
+ProfSvc                                   Running Automatic
+PushToInstall                             Stopped    Manual
+QWAVE                                     Stopped    Manual
+RasAuto                                   Stopped    Manual
+RasMan                                    Stopped    Manual
+RdAgent                                   Running Automatic
+refsdedupsvc                              Stopped    Manual
+RemoteAccess                              Stopped  Disabled
+RemoteRegistry                            Stopped Automatic
+RmSvc                                     Running    Manual
+RpcEptMapper                              Running Automatic
+RpcLocator                                Stopped    Manual
+RpcSs                                     Running Automatic
+RSoPProv                                  Stopped    Manual
+sacsvr                                    Running    Manual
+SamSs                                     Running Automatic
+SCardSvr                                  Stopped    Manual
+ScDeviceEnum                              Running    Manual
+Schedule                                  Running Automatic
+SCPolicySvc                               Stopped    Manual
+seclogon                                  Stopped    Manual
+SecurityHealthService                     Running    Manual
+SEMgrSvc                                  Stopped    Manual
+SENS                                      Running Automatic
+Sense                                     Stopped    Manual
+SensorDataService                         Stopped    Manual
+SensorService                             Stopped    Manual
+SensrSvc                                  Stopped    Manual
+SessionEnv                                Running    Manual
+SharedAccess                              Stopped    Manual
+ShellHWDetection                          Running Automatic
+shpamsvc                                  Stopped  Disabled
+smphost                                   Stopped    Manual
+SNMPTrap                                  Stopped    Manual
+Spooler                                   Running Automatic
+sppsvc                                    Stopped Automatic
+SSDPSRV                                   Stopped  Disabled
+ssh-agent                                 Stopped  Disabled
+sshd                                      Running Automatic
+SstpSvc                                   Stopped    Manual
+StateRepository                           Running Automatic
+StiSvc                                    Stopped    Manual
+StorSvc                                   Running Automatic
+svsvc                                     Stopped    Manual
+swprv                                     Stopped    Manual
+SysMain                                   Running Automatic
+SystemEventsBroker                        Running Automatic
+tapisrv                                   Stopped    Manual
+TermService                               Running    Manual
+TextInputManagementService                Running Automatic
+Themes                                    Running Automatic
+TieringEngineService                      Stopped    Manual
+TimeBrokerSvc                             Running    Manual
+TokenBroker                               Running    Manual
+TrkWks                                    Running Automatic
+TrustedInstaller                          Stopped    Manual
+tzautoupdate                              Stopped  Disabled
+UALSVC                                    Running Automatic
+UdkUserSvc_3de26a                         Running    Manual
+UevAgentService                           Stopped  Disabled
+UmRdpService                              Running    Manual
+UnistoreSvc_3de26a                        Stopped    Manual
+upnphost                                  Stopped  Disabled
+UserDataSvc_3de26a                        Stopped    Manual
+UserManager                               Running Automatic
+UsoSvc                                    Running Automatic
+VaultSvc                                  Running    Manual
+vds                                       Stopped    Manual
+vmicguestinterface                        Stopped    Manual
+vmicheartbeat                             Running    Manual
+vmickvpexchange                           Running    Manual
+vmicrdv                                   Stopped    Manual
+vmicshutdown                              Running    Manual
+vmictimesync                              Running    Manual
+vmicvmsession                             Stopped    Manual
+vmicvss                                   Stopped    Manual
+VSS                                       Stopped    Manual
+W32Time                                   Running Automatic
+WaaSMedicSvc                              Stopped    Manual
+WalletService                             Stopped    Manual
+WarpJITSvc                                Stopped    Manual
+WbioSrvc                                  Stopped    Manual
+Wcmsvc                                    Running Automatic
+wcncsvc                                   Stopped    Manual
+WdiServiceHost                            Stopped    Manual
+WdiSystemHost                             Stopped    Manual
+WdNisSvc                                  Running    Manual
+Wecsvc                                    Stopped    Manual
+WEPHOSTSVC                                Stopped    Manual
+wercplsupport                             Stopped    Manual
+WerSvc                                    Stopped    Manual
+WFDSConMgrSvc                             Stopped    Manual
+WiaRpc                                    Stopped    Manual
+WinDefend                                 Running Automatic
+WindowsAzureGuestAgent                    Running Automatic
+WinHttpAutoProxySvc                       Running    Manual
+Winmgmt                                   Running Automatic
+WinRM                                     Running Automatic
+wisvc                                     Stopped    Manual
+WlanSvc                                   Stopped    Manual
+wlidsvc                                   Stopped    Manual
+WManSvc                                   Stopped    Manual
+wmiApSrv                                  Stopped    Manual
+WMPNetworkSvc                             Stopped    Manual
+workfolderssvc                            Stopped    Manual
+WPDBusEnum                                Stopped    Manual
+WpnService                                Running Automatic
+WpnUserService_3de26a                     Running Automatic
+WSAIFabricSvc                             Running Automatic
+WSearch                                   Stopped  Disabled
+wuauserv                                  Stopped    Manual
+XblAuthManager                            Stopped    Manual
+ZTHELPER                                  Stopped    Manual
+
+
+
+--- TOP 5 PROCESSES (BY CPU) ---
+
+Name      Id    CPU
+----      --    ---
+Code    4580 138.59
+Code    8776  96.59
+MsMpEng 3496  94.59
+Code    7048  59.80
+Code    6800  35.09
+
+
+
+--- RECENT 5 SYSTEM ERRORS & WARNINGS ---
+
+TimeCreated              Id LevelDisplayName Message
+-----------              -- ---------------- -------
+12/16/2026 5:40:56 PM 10016 Warning          The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID …
+12/16/2026 5:30:26 PM    47 Warning          Time Provider NtpClient: No valid response has been received from manually configured peer time.windows.com,0x8 after 8 attempts to contact it. This peer will be disc…
+12/16/2026 5:29:05 PM 10016 Warning          The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID …
+12/16/2026 5:26:49 PM  1040 Error            Pre-attestation health checks confirm a critical component has failed, and the device is not expected to pass attestation.…
+12/16/2026 5:26:30 PM    51 Error            Failed NetVsc VF association with VfSerialNumber (1) FailureReason (Unknown.) Status (The object was not found.)
+
+
+
+--- READY SCHEDULED TASKS ---
+
+TaskName                                                               State
+--------                                                               -----
+MicrosoftEdgeUpdateTaskMachineUA{D4108DD9-CF0B-4212-98DE-2D8DA1798F60} Ready
+.NET Framework NGEN v4.0.30319                                         Ready
+.NET Framework NGEN v4.0.30319 64                                      Ready
+RecoverabilityToastTask                                                Ready
+AD RMS Rights Policy Template Management (Manual)                      Ready
+EDP Policy Manager                                                     Ready
+MareBackup                                                             Ready
+Microsoft Compatibility Appraiser Exp                                  Ready
+PcaPatchDbTask                                                         Ready
+SdbinstMergeDbTask                                                     Ready
+StartupAppTask                                                         Ready
+appuriverifierdaily                                                    Ready
+appuriverifierinstall                                                  Ready
+CleanupTemporaryState                                                  Ready
+DsSvcCleanup                                                           Ready
+Proxy                                                                  Ready
+BitLocker Encrypt All Drives                                           Ready
+BitLocker MDM policy Refresh                                           Ready
+UninstallDeviceTask                                                    Ready
+BgTaskRegistrationMaintenanceTask                                      Ready
+maintenancetasks                                                       Ready
+AikCertEnrollTask                                                      Ready
+CryptoPolicyTask                                                       Ready
+KeyPreGenTask                                                          Ready
+SystemTask                                                             Ready
+UserTask                                                               Ready
+UserTask-Roam                                                          Ready
+ProactiveScan                                                          Ready
+SyspartRepair                                                          Ready
+CreateObjectTask                                                       Ready
+Backup                                                                 Ready
+Restore                                                                Ready
+Consolidator                                                           Ready
+UsbCeip                                                                Ready
+Data Integrity Check And Scan                                          Ready
+Data Integrity Scan                                                    Ready
+Data Integrity Scan for Crash Recovery                                 Ready
+ScheduledDefrag                                                        Ready
+Device                                                                 Ready
+Device User                                                            Ready
+Metadata Refresh                                                       Ready
+HandleCommand                                                          Ready
+HandleWnsCommand                                                       Ready
+IntegrityCheck                                                         Ready
+LocateCommandUserSession                                               Ready
+RegisterDeviceAccountChange                                            Ready
+RegisterDevicePolicyChange                                             Ready
+RegisterDeviceProtectionStateChanged                                   Ready
+RegisterDeviceSettingChange                                            Ready
+RegisterUserDevice                                                     Ready
+Scheduled                                                              Ready
+UnexpectedCodepath                                                     Ready
+DirectXDatabaseUpdater                                                 Ready
+DXGIAdapterCache                                                       Ready
+SilentCleanup                                                          Ready
+Diagnostics                                                            Ready
+StorageSense                                                           Ready
+EDP App Launch Task                                                    Ready
+EDP Auth Task                                                          Ready
+EDP Inaccessible Credentials Task                                      Ready
+StorageCardEncryption Task                                             Ready
+ExploitGuard MDM policy Refresh                                        Ready
+GovernedFeatureUsageProcessing                                         Ready
+ReconcileConfigs                                                       Ready
+ReconcileFeatures                                                      Ready
+UsageDataFlushing                                                      Ready
+UsageDataReceiver                                                      Ready
+UsageDataReporting                                                     Ready
+RefreshCache                                                           Ready
+Monitoring                                                             Ready
+InputSettingsRestoreDataAvailable                                      Ready
+LocalUserSyncDataAvailable                                             Ready
+MouseSyncDataAvailable                                                 Ready
+PenSyncDataAvailable                                                   Ready
+RemoteMouseSyncDataAvailable                                           Ready
+RemotePenSyncDataAvailable                                             Ready
+RemoteTouchpadSyncDataAvailable                                        Ready
+syncpensettings                                                        Ready
+TouchpadSyncDataAvailable                                              Ready
+RestoreDevice                                                          Ready
+ScanForUpdates                                                         Ready
+ScanForUpdatesAsUser                                                   Ready
+SmartRetry                                                             Ready
+Synchronize Language Settings                                          Ready
+La57Cleanup                                                            Ready
+Installation                                                           Ready
+ReconcileLanguageResources                                             Ready
+TempSignedLicenseExchange                                              Ready
+WindowsActionDialog                                                    Ready
+WinSAT                                                                 Ready
+Cellular                                                               Ready
+Logon                                                                  Ready
+LPRemove                                                               Ready
+NcsiIdentifyUserProxies                                                Ready
+PCR Prediction Framework Firmware Update Task                          Ready
+Secure-Boot-Update                                                     Ready
+Sqm-Tasks                                                              Ready
+Device Install Group Policy                                            Ready
+Device Install Reboot Required                                         Ready
+Sysprep Generalize Drivers                                             Ready
+AnalyzeSystem                                                          Ready
+PrinterCleanupTask                                                     Ready
+LoginCheck                                                             Ready
+Registration                                                           Ready
+MobilityManager                                                        Ready
+VerifyWinRE                                                            Ready
+Initialization                                                         Ready
+RegIdleBackup                                                          Ready
+CleanupOldPerfLogs                                                     Ready
+ServerManager                                                          Ready
+StartComponentCleanup                                                  Ready
+CreateObjectTask                                                       Ready
+IndexerAutomaticMaintenance                                            Ready
+UpdateUserPictureTask                                                  Ready
+UpdateUserPictureTaskContained                                         Ready
+Configuration                                                          Ready
+SvcRestartTask                                                         Ready
+SpaceAgentTask                                                         Ready
+SpaceManagerTask                                                       Ready
+SpeechModelDownloadTask                                                Ready
+MaintenanceTasks                                                       Ready
+Storage Tiers Management Initialization                                Ready
+Interactive                                                            Ready
+MsCtfMonitor                                                           Ready
+ForceSynchronizeTime                                                   Ready
+SynchronizeTime                                                        Ready
+SynchronizeTimeZone                                                    Ready
+Tpm-HASCertRetr                                                        Ready
+Tpm-Maintenance                                                        Ready
+Tpm-PreAttestationHealthCheck                                          Ready
+Report policies                                                        Ready
+Schedule Scan                                                          Ready
+Schedule Scan Static Task                                              Ready
+Schedule Wake To Work                                                  Ready
+USO_UxBroker                                                           Ready
+UUS Failover Task                                                      Ready
+UPnPHostConfig                                                         Ready
+Windows Defender Cache Maintenance                                     Ready
+Windows Defender Cleanup                                               Ready
+Windows Defender Scheduled Scan                                        Ready
+Windows Defender Verification                                          Ready
+QueueReporting                                                         Ready
+BfeOnServiceStartTypeChange                                            Ready
+UpdateLibrary                                                          Ready
+InitialConfiguration                                                   Ready
+Calibration Loader                                                     Ready
+Refresh Group Policy Cache                                             Ready
+Scheduled Start                                                        Ready
+MoProfileManagement                                                    Ready
+Work Folders Logon Synchronization                                     Ready
+Work Folders Maintenance Work                                          Ready
+OobeDiscovery                                                          Ready
+
+
