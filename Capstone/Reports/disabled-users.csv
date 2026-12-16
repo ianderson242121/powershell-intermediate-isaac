@@ -1,0 +1,8 @@
+#TYPE Selected.Microsoft.ActiveDirectory.Management.ADUser
+"Username","Name","Department"
+"Guest","Guest",
+"krbtgt","krbtgt",
+"oldemployee","old.employee","HR"
+"formerstaff","former.staff","HR"
+"tempemployee","temp.employee","HR"
+"former.employee","Former Employee",

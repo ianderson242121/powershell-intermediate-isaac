@@ -1,0 +1,3 @@
+#TYPE System.Management.Automation.PSCustomObject
+"Username","Department","PreviousStatus","CurrentStatus","GroupMemberships","Date"
+"cmorgan","IT","Enabled","Disabled","Domain Users; IT_Users","2026-12-16"

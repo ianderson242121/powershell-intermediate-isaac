@@ -4,10 +4,10 @@ Import-Module ActiveDirectory
 #Setting up our functions and variables
 $ConfigPath = "$PSScriptRoot\toolkit-config.json"
 $Config = Get-Content -Path $ConfigPath -Raw | ConvertFrom-Json
-$Report = "$PSScriptRoot\Reports"
+$ReportFolder = "$PSScriptRoot\Reports"
 
-if (-not (Test-Path $Report)) {
-    New-Item -Path $Report -ItemType Directory | Out-Null
+if (-not (Test-Path $ReportFolder)) {
+    New-Item -Path $ReportFolder -ItemType Directory | Out-Null
 }
 
 #Onboard new employees section
@@ -44,7 +44,7 @@ function Invoke-EmployeeOnboarding {
         }
 
         $Username = ($First.Substring(0, 1) + $Last).ToLower()
-        $Email    = "$($First.ToLower()).$($Last.ToLower())@$($Config.EmailDomain)"
+        $Email = "$($First.ToLower()).$($Last.ToLower())@$($Config.EmailDomain)"
 
         $DeptConfig = $Config.Departments | Where-Object { $_.Name -eq $Dept }
         if (-not $DeptConfig) {
@@ -102,11 +102,9 @@ function Invoke-EmployeeOnboarding {
         }
     }
 
-    $Report | Export-Csv -Path "$Report\onboarding-report.csv"
-    Write-Host "Saved report to $Report\onboarding-report.csv"
+    $Report | Export-Csv -Path "$ReportFolder\onboarding-report.csv"
+    Write-Host "Saved report to $ReportFolder"
 }
-
-#Update employees section
 function Update-EmployeeAccounts {
 
     param (
@@ -138,17 +136,15 @@ function Update-EmployeeAccounts {
             continue
         }
 
-        # Apply property updates
         Set-ADUser -Identity $Username -Title $NewTitle -OfficePhone $NewPhone
 
-        # Verify changes were applied
         $VerifiedUser = Get-ADUser -Identity $Username -Properties Title, OfficePhone
         if ($VerifiedUser.Title -eq $NewTitle -and $VerifiedUser.OfficePhone -eq $NewPhone) {
-            Write-Host "Updated $Username successfully." -ForegroundColor Green
+            Write-Host "Updated $Username successfully."
             $Status = "Updated"
         }
         else {
-            Write-Host "Update verification failed for $Username." -ForegroundColor Red
+            Write-Host "Update verification failed for $Username."
             $Status = "Verification failed"
         }
 
@@ -160,8 +156,8 @@ function Update-EmployeeAccounts {
         }
     }
 
-    $Report | Export-Csv -Path "$Report\employee-updates-report.csv" -NoTypeInformation
-    Write-Host "Saved report to $Report\employee-updates-report.csv"    
+    $Report | Export-Csv -Path "$ReportFolder\employee-updates-report.csv" -NoTypeInformation
+    Write-Host "Saved report to $ReportFolder\employee-updates-report.csv"    
 }
 
 #Offboard an employee section
@@ -175,7 +171,7 @@ function Invoke-EmployeeOffboarding {
         $Username = (Read-Host "Enter username to offboard (e.g., cmorgan)").Trim()
     }
 
-    $User = Get-ADUser -Filter "SamAccountName -eq '$Username'" -Properties Department, Title, Enabled -ErrorAction SilentlyContinue
+    $User = Get-ADUser -Filter "SamAccountName -eq '$Username'" -Properties Department, Title, Enabled
     if (-not $User) {
         Write-Host "User '$Username' not found."
         return
@@ -211,8 +207,8 @@ function Invoke-EmployeeOffboarding {
         Date = (Get-Date -Format "yyyy-MM-dd")
     }
 
-    $Report | Export-Csv -Path "$Report\offboarding-report.csv"
-    Write-Host "Saved report to $Report\offboarding-report.csv"
+    $Report | Export-Csv -Path "$ReportFolder\offboarding-report.csv"
+    Write-Host "Saved report to $ReportFolder\offboarding-report.csv"
 }
 
 #Active Directory Audit Section
@@ -254,10 +250,10 @@ function Invoke-ActiveDirectoryAudit {
         @{Name = "ComputerName"; Expression = { $_.Name } },
         OperatingSystem
 
-    $DisabledUsers | Export-Csv -Path "$Report\disabled-users.csv"
-    $IncompleteUsers | Export-Csv -Path "$Report\incomplete-users.csv"
-    $EmptyGroups | Export-Csv -Path "$Report\empty-groups.csv"
-    $Computers | Export-Csv -Path "$Report\computer-inventory.csv"
+    $DisabledUsers | Export-Csv -Path "$ReportFolder\disabled-users.csv"
+    $IncompleteUsers | Export-Csv -Path "$ReportFolder\incomplete-users.csv"
+    $EmptyGroups | Export-Csv -Path "$ReportFolder\empty-groups.csv"
+    $Computers | Export-Csv -Path "$ReportFolder\computer-inventory.csv"
 
     $DomainName = (Get-ADDomain).DNSRoot
     $EnabledUsers = $AllUsers | Where-Object { $_.Enabled -eq $true }
@@ -273,8 +269,8 @@ function Invoke-ActiveDirectoryAudit {
         TotalComputers = $Computers.Count
     }
 
-    $Summary | ConvertTo-Json | Out-File -FilePath "$Report\ad-audit-summary.json"
-    Write-Host "AD Audit complete. Reports saved to $Report"
+    $Summary | ConvertTo-Json | Out-File -FilePath "$ReportFolder\ad-audit-summary.json"
+    Write-Host "AD Audit complete. Reports saved to $ReportFolder"
 }
 
 #Disk Usage Section
@@ -309,13 +305,13 @@ function Get-DiskReport {
         }
     }
 
-    $Report | Export-Csv -Path "$Report\disk-report.csv"
-    Write-Host "Saved report to $Report\disk-report.csv"
+    $Report | Export-Csv -Path "$ReportFolder\disk-report.csv"
+    Write-Host "Saved report to $ReportFolder\disk-report.csv"
 }
 
 #Health Audit portion
 function Invoke-WindowsHealthAudit {
-    $Report = "$Report\windows-health-check.txt"
+    $Report = "$ReportFolder\windows-health-check.txt"
     $Date = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
     $ProcCount = $Config.HealthCheck.ProcessCount
     $EvtCount = $Config.HealthCheck.EventCount
@@ -326,20 +322,20 @@ function Invoke-WindowsHealthAudit {
     "Report Date:   $Date"                     | Out-File $Report -Append
     "=========================================" | Out-File $Report -Append
 
-    "`nSERVICES" | Out-File $Report -Append
+    "`nSERVICES" | Out-File -FilePath $Report -Append
     Get-Service | Select-Object Name, Status, StartType | Format-Table -AutoSize | Out-String | Out-File $Report -Append
 
-    "`nTOP $ProcCount PROCESSES (BY CPU)" | Out-File $Report -Append
+    "`nTOP $ProcCount PROCESSES (BY CPU)" | Out-File -FilePath $Report -Append
     Get-Process | Sort-Object CPU -Descending | Select-Object -First $ProcCount Name, Id, CPU | Format-Table -AutoSize | Out-String | Out-File $Report -Append
 
-    "`nRECENT $EvtCount SYSTEM ERRORS & WARNINGS" | Out-File $Report -Append
+    "`nRECENT $EvtCount SYSTEM ERRORS & WARNINGS" | Out-File -FilePath $Report -Append
     Get-WinEvent -FilterHashtable @{LogName = 'System'; Level = 2, 3} -MaxEvents $EvtCount -ErrorAction SilentlyContinue |
         Select-Object TimeCreated, Id, LevelDisplayName, Message | Format-Table -AutoSize | Out-String | Out-File $Report -Append
 
-    "`nREADY SCHEDULED TASKS" | Out-File $Report -Append
+    "`nREADY SCHEDULED TASKS" | Out-File -FilePath $Report -Append
     Get-ScheduledTask | Where-Object { $_.State -eq 'Ready' } | Select-Object TaskName, State | Format-Table -AutoSize | Out-String | Out-File $Report -Append
 
-    Write-Host "Saved report to $Report"
+    Write-Host "Saved report to $ReportFolder"
 }
 
 #The toolkit interface when starting the script
