@@ -8,13 +8,13 @@ Requires windows and powershell. Active directory is a must imported module whic
 First have your terminal lined up in the directory of the script. Once you do that, enter ".\SysAdminToolkit". You will be prompted to select certain actions regarding Active Directory and Windows System Administration. Choose your option following the number system, 0 - 6. Regarding employee actions, ensure you have the necessary files in input before proceeding. With offboarding, you must enter the username of the employee. Each action completed will bring you back to the menu of the toolkit, if you wish to exit, enter 0. 
 
 # Description of Available Functions
-Onboard New Employees
+## Onboard New Employees
 - Like the title, you can onboard new employees based on the csv you provide in the input folder.
-Update Existing Employees
+## Update Existing Employees
 - Like the title, you can update existing employees through a csv you provide in the input folder.
-Offboard an employee
+## Offboard an employee
 - Like the title, you can offboard an employee. It requires the usersname from your input and confirmation before proceeding.
-Generate Active Directory Audit
+## Generate Active Directory Audit
 - This function will provide you a list that looks like this... 
 - "ReportDate":  "2026-12-16",
     "Domain":  "nwtc.local",
@@ -24,10 +24,10 @@ Generate Active Directory Audit
     "IncompleteUsers":  13,
     "EmptySecurityGroups":  41,
     "TotalComputers":  48
-Generate Disk Usage Report
+## Generate Disk Usage Report
 - This function will give you a list that looks like this...
 - "DC01","C:","29.45","2.19","7.44","Below Minimum (20%)"
-Perform Windows Health Audit
+## Perform Windows Health Audit
 - This function will give you a list of what's happening in the background of a system. It provides processes, services, as well as other information you may find interesting. 
 
 # Instructions for modifying the JSON configuration
